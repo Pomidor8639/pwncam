@@ -1,5 +1,8 @@
 # pwncam
 
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Зависимости](https://img.shields.io/badge/%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%BD%D0%B5%D1%82-brightgreen)
+
 Инструмент для камер и регистраторов Dahua: ищет уязвимые устройства через облако P2P по серийникам, брутит найденные по IP и проверяет модели на наличие динамика и PTZ.
 
 Python 3.10+, внешних зависимостей нет — криптография (AES, WSSE, PBKDF2, SmartPSS) и протоколы (PTCP, DHIP, DVRIP) реализованы внутри.
